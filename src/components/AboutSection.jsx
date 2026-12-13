@@ -1,3 +1,5 @@
+import family from "../assets/images/antonie-allKids.jpg";
+import "./AboutSection.css";
 function AboutSection() {
   return (
     <section className="about-section">
